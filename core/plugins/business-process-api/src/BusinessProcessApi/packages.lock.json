@@ -24,9 +24,9 @@
       },
       "Microsoft.PowerApps.MSBuild.Plugin": {
         "type": "Direct",
-        "requested": "[1.52.1, )",
-        "resolved": "1.52.1",
-        "contentHash": "/a+52c5veTU7h+wl+K6FU0AAOKn8dMvQ5IeUy23LDTpMtZq22vThWm31xEC8RNMgADAgl9l6tzBOZmxm9g7g0w=="
+        "requested": "[2.16.1, )",
+        "resolved": "2.16.1",
+        "contentHash": "LgWQd+8rMR73X7/5kX0U7fv5e/KOSXbGaGMwt3o5wBoRKKPiuf6OeHwqrQpuCH0etDpILfq681/w8U0JtjsGJw=="
       },
       "Microsoft.Bcl.AsyncInterfaces": {
         "type": "Transitive",
